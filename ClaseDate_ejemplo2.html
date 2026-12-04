@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+    <style>
+        h1,
+        h2 {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            background-color: aquamarine;
+
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Fecha y hora actual con Java Script</h1>
+    <script>
+        var fecha = new Date();
+        document.write("Fecha Completa:");
+        document.write(fecha.toLocaleString());
+        document.write("<br>Año:");
+        document.write(fecha.getUTCFullYear().toLocaleString());
+        document.write("<br>Mes:");
+        document.write((fecha.getMonth() + 1).toLocaleString());
+        document.write("<br>día:");
+        document.write(fecha.getDate().toLocaleString());
+        document.write("<br>Hora:");
+        document.write(fecha.getHours().toLocaleString());
+        document.write("<br>Minutos:");
+        document.write(fecha.getMinutes().toLocaleString());
+        document.write("<br>Segundos:");
+        document.write(fecha.getSeconds().toLocaleString());
+    </script>
+    <h2>Este fue un ejemplo del uso de funciones de la clase Date</h2>
+
+
+</body>
+
+</html>
